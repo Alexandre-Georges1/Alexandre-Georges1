@@ -1,0 +1,105 @@
+<div align="center">
+  <img src="./Frame 23.png" alt="Header Banner" />
+  <img style="width:100%;height:3px;" src="./bar.gif" />
+</div>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=800&height=70&duration=4000&lines=Hi+There,+I'm+Alexandre+Georges!;IT+Student+&+Freelance+Developer;Specialized+in+React+&+Django+REST+API!&color=3B82F6" alt="Intro" /> 
+</p>
+
+# 👨‍💻 About Me
+
+Welcome to my profile! I am **KAO Alexandre Georges Essowedeou**, a passionate **IT Student** and **Freelance Developer**. I specialize in building robust backend systems, dynamic user interfaces, and engaging applications. My goal is to deliver clean code and innovative solutions, and I am actively open to professional opportunities and exciting freelance challenges.
+
+- 🎓 **Education:** IT Student (Computer Science)
+- 💼 **Experience:** Freelance Developer
+- 💻 **Main Stack:** Python, Java, TypeScript, React, Django REST API
+- 🗄️ **Databases:** PostgreSQL, MySQL, SQLite
+- 💬 **Ask me about:** Web Development, API Architecture, Database Design
+- 🗣️ **Languages:** French, English
+- 📫 **How to reach me:** Feel free to reach out through my social links below!
+
+---
+
+## 🛠️ Technical Arsenal
+
+<table align="center" cellpadding="10"> 
+    <tr>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=python" width="45" height="45" alt="python" />
+            <br>Python
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=java" width="45" height="45" alt="java" />
+            <br>Java
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=typescript" width="45" height="45" alt="typescript" />
+            <br>TypeScript
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=javascript" width="45" height="45" alt="javascript" />
+            <br>JavaScript
+        </td>
+        <td align="center" width="90">
+      	    <img src="https://skillicons.dev/icons?i=react" alt="React" width="45" height="45" />
+            <br>React
+        </td>
+    </tr>
+    <tr>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=django" width="45" height="45" alt="Django" />
+            <br>Django
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=postman" width="45" height="45" alt="REST API" />
+            <br>REST APIs
+        </td>
+        <td align="center" width="90">
+          <img src="https://skillicons.dev/icons?i=postgresql" width="45" height="45" alt="PostgreSQL" />
+          <br>PostgreSQL
+        </td>
+        <td align="center" width="90">
+          <img src="https://skillicons.dev/icons?i=mysql" width="45" height="45" alt="MySQL" />
+          <br>MySQL
+        </td>
+        <td align="center" width="90">
+           <img src="https://skillicons.dev/icons?i=git" width="45" height="45" alt="Git" />
+           <br>Git
+        </td>
+    </tr>
+</table>
+
+<br>
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/elitesun-dev">
+    <img src="https://github-readme-stats.vercel.app/api?username=elitesun-dev&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=FFFFFF&icon_color=3B82F6&title_color=3B82F6" alt="GitHub Stats" width="400" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=elitesun-dev&theme=radical&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6" alt="GitHub Streak" width="400" />
+  </a>
+</p>
+
+---
+
+## 🌐 Let's Connect!
+
+<div align="center">
+<a href="https://www.linkedin.com/in/galexandree" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Alexandre LinkedIn" height="40" width="50" /></a>
+</div>
+
+---
+
+<table cellpadding="0" border="0" width="100%">
+  <tr>
+    <td align="center">
+      <img alt="Coding" width="800" src="https://user-images.githubusercontent.com/113350806/236842414-18101a37-92f5-4de7-a46d-eeaca6e16cbd.gif">
+    </td>
+  </tr>
+</table>
+
+### ✍️ Random Dev Quote
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Quote" />
+</p>
