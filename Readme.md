@@ -1,126 +1,187 @@
 <div align="center">
-  <img src="./Frame 23.png" alt="Header Banner" />
-  <img style="width:100%;height:3px;" src="./bar.gif" />
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                  ANIMATED HEADER                       -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+```
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   ██╗  ██╗ █████╗  ██████╗     █████╗  ██████╗              ║
+║   ██║ ██╔╝██╔══██╗██╔═══██╗   ██╔══██╗██╔════╝              ║
+║   █████╔╝ ███████║██║   ██║   ███████║██║  ███╗             ║
+║   ██╔═██╗ ██╔══██║██║   ██║   ██╔══██║██║   ██║             ║
+║   ██║  ██╗██║  ██║╚██████╔╝   ██║  ██║╚██████╔╝             ║
+║   ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝    ╚═╝  ╚═╝ ╚═════╝             ║
+║                                                              ║
+║          A L E X A N D R E   G E O R G E S                  ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+<img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=700&size=22&center=true&vCenter=true&width=800&height=60&duration=3500&pause=800&lines=Full-Stack+Engineer+%7C+React+%26+Django;Turning+Ideas+Into+Scalable+Systems;Clean+Code.+Sharp+UI.+Solid+APIs.;Available+for+Freelance+%E2%86%92+Let%27s+Build+Something&color=00D9FF" />
+
+<br/>
+
+![](https://komarev.com/ghpvc/?username=Alexandre-Georges1&style=for-the-badge&color=0D1117&labelColor=00D9FF&label=PROFILE+VIEWS)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/galexandree)
+&nbsp;
+![Status](https://img.shields.io/badge/STATUS-Open_to_Work-00FF94?style=for-the-badge&labelColor=0D1117)
+
 </div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=800&height=70&duration=4000&lines=Hi+There,+I'm+Alexandre+Georges!;IT+Student+&+Freelance+Developer;Specialized+in+React+&+Django+REST+API!&color=3B82F6" alt="Intro" /> 
-</p>
+---
 
-# 👨‍💻 About Me
+<table width="100%" border="0">
+<tr>
+<td width="55%" valign="top">
+
+## `$ whoami`
+
+```typescript
+const Alexandre = {
+  name     : "KAO Alexandre Georges Essowedeou",
+  role     : "Full-Stack Developer & IT Student",
+  location : "🌍 Africa",
+  
+  stack: {
+    frontend : ["React", "TypeScript", "JavaScript"],
+    backend  : ["Django REST", "Python", "Java"],
+    database : ["PostgreSQL", "MySQL", "SQLite"],
+    tools    : ["Git", "Postman", "REST APIs"],
+  },
+  
+  principles: [
+    "Clean architecture over clever hacks",
+    "UX-first thinking",
+    "Ship fast, iterate faster",
+  ],
+
+  currentFocus : "Building end-to-end products",
+  availableFor : "Freelance & Collaboration 🤝",
+};
+```
+
+</td>
+<td width="45%" valign="top" align="center">
+
+## `$ stats --live`
+
+<br/>
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alexandre-Georges1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github)](https://github.com/Alexandre-Georges1)
+
+<br/>
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Alexandre-Georges1&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF)](https://github.com/Alexandre-Georges1)
+
+</td>
+</tr>
+</table>
+
+---
+
+## `$ cat tech_stack.json`
 
 <div align="center">
-  <blockquote>
-    <p><em>"Building seamless user experiences and robust scalable systems."</em></p>
-  </blockquote>
+
+### ◈ FRONTEND
+
+| React | TypeScript | JavaScript | HTML5 | CSS3 |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=react" width="40"/> | <img src="https://skillicons.dev/icons?i=typescript" width="40"/> | <img src="https://skillicons.dev/icons?i=javascript" width="40"/> | <img src="https://skillicons.dev/icons?i=html" width="40"/> | <img src="https://skillicons.dev/icons?i=css" width="40"/> |
+
+### ◈ BACKEND & DATA
+
+| Python | Django | Java | PostgreSQL | MySQL |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=python" width="40"/> | <img src="https://skillicons.dev/icons?i=django" width="40"/> | <img src="https://skillicons.dev/icons?i=java" width="40"/> | <img src="https://skillicons.dev/icons?i=postgresql" width="40"/> | <img src="https://skillicons.dev/icons?i=mysql" width="40"/> |
+
+### ◈ TOOLS & WORKFLOW
+
+| Git | GitHub | Postman | VSCode | Linux |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=git" width="40"/> | <img src="https://skillicons.dev/icons?i=github" width="40"/> | <img src="https://skillicons.dev/icons?i=postman" width="40"/> | <img src="https://skillicons.dev/icons?i=vscode" width="40"/> | <img src="https://skillicons.dev/icons?i=linux" width="40"/> |
+
 </div>
 
-Welcome to my profile! I am **KAO Alexandre Georges Essowedeou**, a passionate **IT Student** and **Freelance Developer**. I thrive on creating end-to-end applications, blending clean **Frontend** interfaces with powerful **Backend** architectures.
-
-Whether it's designing an intuitive UI with React or building a secure and fast REST API with Django, I am always eager to take on new challenges and contribute to impactful projects.
-
-### 🌟 What I do
-- 🎨 **Frontend Development:** Crafting responsive, dynamic, and user-centric interfaces.
-- ⚙️ **Backend Engineering:** Designing robust APIs and managing database architectures.
-- 🧩 **Problem Solving:** Turning complex ideas into elegant, maintainable code.
-
-### 🎯 Quick Facts
-- 🎓 **Education:** IT Student (Computer Science)
-- 💼 **Experience:** Freelance Developer
-- 💻 **Main Stack:** React (Frontend) | Django REST API (Backend) | Python | Java | TypeScript
-- 🗄️ **Databases:** PostgreSQL, MySQL, SQLite
-- 💬 **Ask me about:** Full-Stack Web Development, API Architecture, Database Design
-- 🗣️ **Languages:** French, English
-
 ---
 
-## 🛠️ Technical Arsenal
-
-<table align="center" cellpadding="10"> 
-    <tr>
-        <td align="center" width="90">
-      	    <img src="https://skillicons.dev/icons?i=react" alt="React" width="45" height="45" />
-            <br>React
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=javascript" width="45" height="45" alt="javascript" />
-            <br>JavaScript
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=typescript" width="45" height="45" alt="typescript" />
-            <br>TypeScript
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=python" width="45" height="45" alt="python" />
-            <br>Python
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=java" width="45" height="45" alt="java" />
-            <br>Java
-        </td>
-    </tr>
-    <tr>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=django" width="45" height="45" alt="Django" />
-            <br>Django
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=postman" width="45" height="45" alt="REST API" />
-            <br>REST APIs
-        </td>
-        <td align="center" width="90">
-          <img src="https://skillicons.dev/icons?i=postgresql" width="45" height="45" alt="PostgreSQL" />
-          <br>PostgreSQL
-        </td>
-        <td align="center" width="90">
-          <img src="https://skillicons.dev/icons?i=mysql" width="45" height="45" alt="MySQL" />
-          <br>MySQL
-        </td>
-        <td align="center" width="90">
-           <img src="https://skillicons.dev/icons?i=git" width="45" height="45" alt="Git" />
-           <br>Git
-        </td>
-    </tr>
-</table>
-
-<br>
-
-## 📈 GitHub Activity
-
-<table align="center" border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/Alexandre-Georges1">
-        <img align="center" src="https://github-readme-stats.vercel.app/api?username=Alexandre-Georges1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Alexandre's GitHub Stats" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Alexandre-Georges1">
-        <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Alexandre-Georges1&theme=tokyonight&hide_border=true&background=0D1117" alt="Alexandre's GitHub Streak" />
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🌐 Let's Connect!
+## `$ git log --graph --oneline`
 
 <div align="center">
-<a href="https://www.linkedin.com/in/galexandree" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Alexandre LinkedIn" height="40" width="50" /></a>
+
+```
+* [FRONTEND]  ──────── Responsive & accessible React UIs
+* [BACKEND]   ──────── Secure, scalable Django REST APIs
+* [DATABASE]  ──────── Optimized schemas & complex queries  
+* [DEVOPS]    ──────── Git workflow, CI/CD fundamentals
+* [DESIGN]    ──────── Clean UI/UX, wireframing to deployment
+```
+
 </div>
 
 ---
 
-<table cellpadding="0" border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img alt="Coding" width="800" src="https://user-images.githubusercontent.com/113350806/236842414-18101a37-92f5-4de7-a46d-eeaca6e16cbd.gif">
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+## `$ ls -la ./strengths`
+
+```
+drwxr-xr-x  🎨  Frontend Architecture
+drwxr-xr-x  ⚡  REST API Engineering  
+drwxr-xr-x  🗄️  Database Design
+drwxr-xr-x  🧩  Problem Decomposition
+drwxr-xr-x  🚀  Full-Stack Delivery
+drwxr-xr-x  🌐  French & English
+```
+
+</td>
+<td width="50%" valign="top">
+
+## `$ top --languages`
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Alexandre-Georges1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&langs_count=6)](https://github.com/Alexandre-Georges1)
+
+</td>
+</tr>
 </table>
 
-### ✍️ Random Dev Quote
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Quote" />
-</p>
+---
+
+## `$ ping contact`
+
+<div align="center">
+
+```
+PING galexandree @ linkedin.com ...
+64 bytes received: Response time < 24h
+Status: OPEN TO OPPORTUNITIES ✓
+```
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn─galexandree-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/galexandree)
+
+<br/>
+
+> *"The best code is the one that solves real problems — elegantly."*
+> 
+> **— Alexandre Georges**
+
+<br/>
+
+![Wave](https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=80&section=footer&fontColor=ffffff&animation=fadeIn)
+
+</div>
+
+---
+
+<div align="center">
+  <sub>
+    ⚡ <strong>Alexandre Georges</strong> · Full-Stack Developer · Open to Freelance & Opportunities
+  </sub>
+</div>
