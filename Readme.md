@@ -87,12 +87,20 @@ Whether it's designing an intuitive UI with React or building a secure and fast 
 
 ## 📈 GitHub Activity
 
-<p align="center">
-  <a href="https://github.com/Alexandre-Georges1">
-    <img src="https://github-readme-stats.vercel.app/api?username=Alexandre-Georges1&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=FFFFFF&icon_color=3B82F6&title_color=3B82F6" alt="GitHub Stats" width="400" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alexandre-Georges1&theme=radical&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6" alt="GitHub Streak" width="400" />
-  </a>
-</p>
+<table align="center" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Alexandre-Georges1">
+        <img align="center" src="https://github-readme-stats.vercel.app/api?username=Alexandre-Georges1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Alexandre's GitHub Stats" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Alexandre-Georges1">
+        <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Alexandre-Georges1&theme=tokyonight&hide_border=true&background=0D1117" alt="Alexandre's GitHub Streak" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
