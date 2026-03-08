@@ -4,20 +4,7 @@
 <!--                  ANIMATED HEADER                       -->
 <!-- ═══════════════════════════════════════════════════════ -->
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║   ██╗  ██╗ █████╗  ██████╗     █████╗  ██████╗              ║
-║   ██║ ██╔╝██╔══██╗██╔═══██╗   ██╔══██╗██╔════╝              ║
-║   █████╔╝ ███████║██║   ██║   ███████║██║  ███╗             ║
-║   ██╔═██╗ ██╔══██║██║   ██║   ██╔══██║██║   ██║             ║
-║   ██║  ██╗██║  ██║╚██████╔╝   ██║  ██║╚██████╔╝             ║
-║   ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝    ╚═╝  ╚═╝ ╚═════╝             ║
-║                                                              ║
-║          A L E X A N D R E   G E O R G E S                  ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-```
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:00D9FF,100:0D1117&height=200&section=header&text=Alexandre%20Georges&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20IT%20Student&descAlignY=55&descSize=18&descColor=C9D1D9)
 
 <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=700&size=22&center=true&vCenter=true&width=800&height=60&duration=3500&pause=800&lines=Full-Stack+Engineer+%7C+React+%26+Django;Turning+Ideas+Into+Scalable+Systems;Clean+Code.+Sharp+UI.+Solid+APIs.;Available+for+Freelance+%E2%86%92+Let%27s+Build+Something&color=00D9FF" />
 
@@ -43,7 +30,7 @@
 const Alexandre = {
   name     : "KAO Alexandre Georges Essowedeou",
   role     : "Full-Stack Developer & IT Student",
-  location : "🌍 Africa",
+  location : "Africa",
   
   stack: {
     frontend : ["React", "TypeScript", "JavaScript"],
@@ -59,7 +46,7 @@ const Alexandre = {
   ],
 
   currentFocus : "Building end-to-end products",
-  availableFor : "Freelance & Collaboration 🤝",
+  availableFor : "Freelance & Collaboration",
 };
 ```
 
@@ -152,6 +139,16 @@ drwxr-xr-x  🌐  French & English
 
 ---
 
+## `$ cat activity_graph.log`
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Alexandre-Georges1&theme=react-dark&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF6B6B&area=true&area_color=00D9FF)](https://github.com/Alexandre-Georges1)
+
+</div>
+
+---
+
 ## `$ ping contact`
 
 <div align="center">
@@ -174,14 +171,6 @@ Status: OPEN TO OPPORTUNITIES ✓
 
 <br/>
 
-![Wave](https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=80&section=footer&fontColor=ffffff&animation=fadeIn)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00D9FF,100:0D1117&height=100&section=footer)
 
-</div>
-
----
-
-<div align="center">
-  <sub>
-    ⚡ <strong>Alexandre Georges</strong> · Full-Stack Developer · Open to Freelance & Opportunities
-  </sub>
 </div>
