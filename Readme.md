@@ -9,15 +9,28 @@
 
 # 👨‍💻 About Me
 
-Welcome to my profile! I am **KAO Alexandre Georges Essowedeou**, a passionate **IT Student** and **Freelance Developer**. I specialize in building robust backend systems, dynamic user interfaces, and engaging applications. My goal is to deliver clean code and innovative solutions, and I am actively open to professional opportunities and exciting freelance challenges.
+<div align="center">
+  <blockquote>
+    <p><em>"Building seamless user experiences and robust scalable systems."</em></p>
+  </blockquote>
+</div>
 
+Welcome to my profile! I am **KAO Alexandre Georges Essowedeou**, a passionate **IT Student** and **Freelance Developer**. I thrive on creating end-to-end applications, blending clean **Frontend** interfaces with powerful **Backend** architectures.
+
+Whether it's designing an intuitive UI with React or building a secure and fast REST API with Django, I am always eager to take on new challenges and contribute to impactful projects.
+
+### 🌟 What I do
+- 🎨 **Frontend Development:** Crafting responsive, dynamic, and user-centric interfaces.
+- ⚙️ **Backend Engineering:** Designing robust APIs and managing database architectures.
+- 🧩 **Problem Solving:** Turning complex ideas into elegant, maintainable code.
+
+### 🎯 Quick Facts
 - 🎓 **Education:** IT Student (Computer Science)
 - 💼 **Experience:** Freelance Developer
-- 💻 **Main Stack:** Python, Java, TypeScript, React, Django REST API
+- 💻 **Main Stack:** React (Frontend) | Django REST API (Backend) | Python | Java | TypeScript
 - 🗄️ **Databases:** PostgreSQL, MySQL, SQLite
-- 💬 **Ask me about:** Web Development, API Architecture, Database Design
+- 💬 **Ask me about:** Full-Stack Web Development, API Architecture, Database Design
 - 🗣️ **Languages:** French, English
-- 📫 **How to reach me:** Feel free to reach out through my social links below!
 
 ---
 
@@ -26,24 +39,24 @@ Welcome to my profile! I am **KAO Alexandre Georges Essowedeou**, a passionate *
 <table align="center" cellpadding="10"> 
     <tr>
         <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=python" width="45" height="45" alt="python" />
-            <br>Python
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=java" width="45" height="45" alt="java" />
-            <br>Java
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=typescript" width="45" height="45" alt="typescript" />
-            <br>TypeScript
+      	    <img src="https://skillicons.dev/icons?i=react" alt="React" width="45" height="45" />
+            <br>React
         </td>
         <td align="center" width="90">
             <img src="https://skillicons.dev/icons?i=javascript" width="45" height="45" alt="javascript" />
             <br>JavaScript
         </td>
         <td align="center" width="90">
-      	    <img src="https://skillicons.dev/icons?i=react" alt="React" width="45" height="45" />
-            <br>React
+            <img src="https://skillicons.dev/icons?i=typescript" width="45" height="45" alt="typescript" />
+            <br>TypeScript
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=python" width="45" height="45" alt="python" />
+            <br>Python
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=java" width="45" height="45" alt="java" />
+            <br>Java
         </td>
     </tr>
     <tr>
